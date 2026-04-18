@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Stylish Stopwatch</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <main class="app">
+      <div class="glow glow-1"></div>
+      <div class="glow glow-2"></div>
+
+      <section class="card">
+        <h1>Stopwatch</h1>
+        <p class="subtitle">Focus. Track. Improve.</p>
+
+        <div class="time-wrap">
+          <span id="time">00:00:00.00</span>
+        </div>
+
+        <p id="status" class="status">Ready</p>
+
+        <div class="controls">
+          <button id="startPauseBtn" class="btn primary">Start</button>
+          <button id="lapBtn" class="btn ghost" disabled>Lap</button>
+          <button id="resetBtn" class="btn danger" disabled>Reset</button>
+        </div>
+
+        <div class="laps-wrap">
+          <div class="laps-header">
+            <h2>Laps</h2>
+            <button id="clearLapsBtn" class="clear-btn" disabled>Clear</button>
+          </div>
+          <ul id="laps" class="laps"></ul>
+        </div>
+      </section>
+    </main>
+
+    <script src="script.js" defer></script>
+  </body>
+</html>
